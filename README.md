@@ -1,23 +1,39 @@
-# Tanishq Pratap Singh
+<h1 align="center">Hi 👋, I'm Tanishq</h1>
+<h3 align="center">Software Developer | Java & Spring Boot | Full-Stack Development | Open Source Contributor | B.Tech IT '27</h3>
 
-I build Java services and full-stack web applications. I’m a final-year B.Tech student in Information Technology at NIET Greater Noida (Class of 2027). I’m looking for a software engineering internship.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanishqpratapsingh01&label=Profile%20views&color=0e75b6&style=flat" alt="tanishqpratapsingh01" /> </p>
 
-[LinkedIn](https://linkedin.com/in/tanishq-pratap-singh) · [LeetCode](https://leetcode.com/u/Tanishqpratapsingh01/) · [Email](mailto:prataptanishq01@gmail.com)
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tanishqpratapsingh01" alt="tanishqpratapsingh01" /></a> </p>
 
-## [DakPay](https://github.com/TanishqPratapSingh01/DakPay) · Offline payment simulator
+- 🔭 I’m currently working on [DakPay – Offline Payment Simulation System](https://github.com/TanishqPratapSingh01/DakPay)
 
-**What happens if the same payment reaches the ledger twice?** In DakPay, nearby devices relay an encrypted payment until one comes online. The ledger uses a unique packet ID to recognize a repeat delivery.
+- 🌱 I’m currently learning **Distributed Systems, Microservices, Apache Kafka, Redis, Docker, Kubernetes, System Design and Cloud Computing**
 
-[Open the simulator](https://dak-pay.vercel.app/#demo) and send the default ₹500 to Bob. Select **Replay last packet**. Bob’s virtual balance stays at ₹1,500.
+- 👯 I’m looking to collaborate on [Open-Source Backend Development, FinTech and Distributed Systems](https://github.com/apache/fineract)
 
-The browser demo runs entirely in JavaScript. The repository also includes a separate **Java 17** implementation with **Spring Boot** and **H2**.
+- 🤝 I’m looking for help with [SpringForge – Interactive Spring Boot Learning Platform](https://github.com/TanishqPratapSingh01/SpringForge)
 
-## More projects
+- 👨‍💻 All of my projects are available at [https://github.com/TanishqPratapSingh01?tab=repositories](https://github.com/TanishqPratapSingh01?tab=repositories)
 
-| Project | What I built | Stack |
-| --- | --- | --- |
-| [SpringForge](https://github.com/TanishqPratapSingh01/SpringForge) · [Demo](https://spring-forge.vercel.app/) | An interactive Spring Boot course with 30 chapters, a Java OOP lab and five guided projects. | React, TypeScript, Vite |
-| [InterviewIQ](https://github.com/TanishqPratapSingh01/InterviewIQ) · [Demo](https://interview-iq-brown-sigma.vercel.app/) | A mock interviewer that asks questions about your résumé and gives feedback on spoken answers. | React, Node.js, MongoDB, Gemini |
-| [Buddy](https://github.com/TanishqPratapSingh01/Buddy) · [Setup](https://github.com/TanishqPratapSingh01/Buddy#-getting-started) | A job search dashboard that combines listings from multiple sources and tracks applications on a Kanban board. | React, Express, MongoDB |
+- 💬 Ask me about **Java, Spring Boot, REST APIs, React.js, Node.js, MongoDB, PostgreSQL, Data Structures & Algorithms and Full-Stack Development**
 
-I keep my Java solutions to data structures and algorithms problems in [NeetCode](https://github.com/TanishqPratapSingh01/NeetCode).
+- 📫 How to reach me **prataptanishq01@gmail.com**
+
+- 📄 Know about my experiences [https://www.linkedin.com/in/tanishq-pratap-singh-2449b0277/](https://www.linkedin.com/in/tanishq-pratap-singh-2449b0277/)
+
+- ⚡ Fun fact **I enjoy solving algorithmic challenges, building payment systems, and playing cricket as an all-rounder.**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/tanishq-pratap-singh-2449b0277/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/tanishq-pratap-singh-2449b0277/" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/https://leetcode.com/u/tanishqpratapsingh01/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/tanishqpratapsingh01/" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanishqpratapsingh01&show_icons=true&locale=en&layout=compact" alt="tanishqpratapsingh01" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanishqpratapsingh01&show_icons=true&locale=en" alt="tanishqpratapsingh01" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanishqpratapsingh01&" alt="tanishqpratapsingh01" /></p>
