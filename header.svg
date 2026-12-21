@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img" aria-labelledby="name">
+  <title id="name">Tanishq Pratap Singh · Java, Spring Boot and full-stack development</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#10293e"/></linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.2" fill="#358494" opacity=".4"/></pattern>
+    <g id="node"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="#123b46" stroke="#58dfc7" stroke-width="2"/></g>
+  </defs>
+  <rect width="960" height="188" rx="18" fill="url(#bg)"/>
+  <rect x="567" y="5" width="380" height="178" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="36" y="47" font-size="15" font-weight="bold" fill="#6eefd1" letter-spacing="3">SOFTWARE DEVELOPER</text>
+    <text x="33" y="109" font-size="50" font-weight="bold" letter-spacing="-1.5" fill="#f2f7ff">Tanishq Pratap Singh</text>
+    <text x="36" y="150" font-size="21" fill="#c0d4e5">Java &#183; Spring Boot &#183; Full-stack development</text>
+  </g>
+  <g stroke="#389a9b" stroke-width="2" fill="none">
+    <path d="M609 42H675L727 94H823L875 42H921M609 146H675L727 94M823 94L875 146H921M636 94H903"/>
+    <path d="M610 42H675L727 94H822L875 146H921" stroke="#62e9c6" stroke-width="3"/>
+  </g>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#node" x="609" y="42"/><use xlink:href="#node" x="609" y="146"/>
+    <use xlink:href="#node" x="636" y="94"/><use xlink:href="#node" x="921" y="42"/>
+    <use xlink:href="#node" x="903" y="94"/><use xlink:href="#node" x="921" y="146"/>
+  </g>
+  <rect x="726" y="45" width="98" height="98" rx="24" fill="#112236" stroke="#307d88" stroke-width="2"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M757 81L744 94L757 107M793 81L806 94L793 107" stroke="#6eefd1"/>
+    <path d="M781 73L769 115" stroke="#ffbe58"/>
+  </g>
+  <g fill="#ffbe58"><circle cx="675" cy="42" r="5"/><circle cx="875" cy="146" r="5"/></g>
+</svg>
