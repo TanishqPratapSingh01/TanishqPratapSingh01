@@ -1,30 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img" aria-labelledby="name">
-  <title id="name">Tanishq Pratap Singh · Java, Spring Boot and full-stack development</title>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#10293e"/></linearGradient>
-    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.2" fill="#358494" opacity=".4"/></pattern>
-    <g id="node"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="#123b46" stroke="#58dfc7" stroke-width="2"/></g>
-  </defs>
-  <rect width="960" height="188" rx="18" fill="url(#bg)"/>
-  <rect x="567" y="5" width="380" height="178" fill="url(#grid)"/>
-  <g font-family="Arial, sans-serif">
-    <text x="36" y="47" font-size="15" font-weight="bold" fill="#6eefd1" letter-spacing="3">SOFTWARE DEVELOPER</text>
-    <text x="33" y="109" font-size="50" font-weight="bold" letter-spacing="-1.5" fill="#f2f7ff">Tanishq Pratap Singh</text>
-    <text x="36" y="150" font-size="21" fill="#c0d4e5">Java &#183; Spring Boot &#183; Full-stack development</text>
-  </g>
-  <g stroke="#389a9b" stroke-width="2" fill="none">
-    <path d="M609 42H675L727 94H823L875 42H921M609 146H675L727 94M823 94L875 146H921M636 94H903"/>
-    <path d="M610 42H675L727 94H822L875 146H921" stroke="#62e9c6" stroke-width="3"/>
-  </g>
-  <g xmlns:xlink="http://www.w3.org/1999/xlink">
-    <use xlink:href="#node" x="609" y="42"/><use xlink:href="#node" x="609" y="146"/>
-    <use xlink:href="#node" x="636" y="94"/><use xlink:href="#node" x="921" y="42"/>
-    <use xlink:href="#node" x="903" y="94"/><use xlink:href="#node" x="921" y="146"/>
-  </g>
-  <rect x="726" y="45" width="98" height="98" rx="24" fill="#112236" stroke="#307d88" stroke-width="2"/>
-  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M757 81L744 94L757 107M793 81L806 94L793 107" stroke="#6eefd1"/>
-    <path d="M781 73L769 115" stroke="#ffbe58"/>
-  </g>
-  <g fill="#ffbe58"><circle cx="675" cy="42" r="5"/><circle cx="875" cy="146" r="5"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
+<title id="title">Tanishq Pratap Singh</title><desc id="desc">Software developer working with Java, Spring Boot and React</desc>
+<defs>
+  <radialGradient id="a" cx=".84" cy=".12" r=".74"><stop stop-color="#5649af"/><stop offset="1" stop-color="#0a1021" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b" cx=".1" cy="1" r=".68"><stop stop-color="#0c616b"/><stop offset="1" stop-color="#081628" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x2=".95" y2=".4"><stop stop-color="#c6f8ff" stop-opacity=".65"/><stop offset=".43" stop-color="#cbccff" stop-opacity=".12"/><stop offset="1" stop-color="#cbcaff" stop-opacity=".52"/></linearGradient>
+  <linearGradient id="glass" x2=".55" y2="1"><stop stop-color="#dcfaff" stop-opacity=".13"/><stop offset=".58" stop-color="#dfeaff" stop-opacity=".025"/><stop offset="1" stop-color="#b5baff" stop-opacity=".09"/></linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r=".85" fill="#e0eaff" opacity=".15"/></pattern>
+  <rect id="base" width="960" height="238" rx="26"/>
+</defs>
+<use href="#base" fill="#080f21"/><use href="#base" fill="url(#a)"/><use href="#base" fill="url(#b)"/><use href="#base" fill="url(#dots)"/>
+<rect x="12" y="12" width="936" height="214" rx="19" fill="url(#glass)" stroke="url(#edge)"/>
+<g font-family="Arial, sans-serif" fill="#f6f9ff">
+<circle cx="49" cy="59" r="10" fill="#62f5d4" opacity=".15"/><circle cx="49" cy="59" r="4.5" fill="#78ffdf"/>
+<text x="69" y="65" font-size="16" letter-spacing="3" font-weight="bold" fill="#9af5e2">SOFTWARE DEVELOPER</text>
+<text x="39" y="132" font-size="54" font-weight="bold" letter-spacing="-1.8">Tanishq Pratap Singh</text>
+<text x="44" y="183" font-size="22" fill="#d5e7fb">Java  ·  Spring Boot  ·  React  ·  TypeScript</text>
+<defs>
+<linearGradient id="sheet" x2=".7" y2="1"><stop stop-color="#cfffff" stop-opacity=".78"/><stop offset=".47" stop-color="#7af4ef" stop-opacity=".34"/><stop offset="1" stop-color="#8873ff" stop-opacity=".28"/></linearGradient>
+<path id="tile" d="M-98 -6L-11 -46Q0 -51 11 -46L98 -6Q110 0 98 6L11 46Q0 51 -11 46L-98 6Q-110 0 -98 -6Z"/>
+</defs>
+<g fill="none" stroke="#aaaaff" stroke-opacity=".45"><path d="M625 161L778 86L924 158M625 82L778 158L924 82"/><ellipse cx="775" cy="123" rx="155" ry="65" transform="rotate(-22 775 123)"/></g>
+<circle cx="642" cy="181" r="4" fill="#8fffe5"/><circle cx="909" cy="65" r="4" fill="#e6dbff"/>
+<g transform="translate(775 151)"><use href="#tile" y="6" fill="#9785ff" opacity=".35"/>
+<use href="#tile" fill="#151e45" opacity=".58"/><use href="#tile" fill="url(#sheet)" stroke="#9785ff" stroke-width="1.7"/>
+<path d="M-99 5L-10 46Q0 50 10 46L99 5" fill="none" stroke="white" stroke-opacity=".65"/></g>
+<g transform="translate(775 117)"><use href="#tile" y="6" fill="#78bfff" opacity=".35"/>
+<use href="#tile" fill="#151e45" opacity=".58"/><use href="#tile" fill="url(#sheet)" stroke="#78bfff" stroke-width="1.7"/>
+<path d="M-99 5L-10 46Q0 50 10 46L99 5" fill="none" stroke="white" stroke-opacity=".65"/></g>
+<g transform="translate(775 83)"><use href="#tile" y="6" fill="#88ffec" opacity=".35"/>
+<use href="#tile" fill="#151e45" opacity=".58"/><use href="#tile" fill="url(#sheet)" stroke="#88ffec" stroke-width="1.7"/>
+<path d="M-99 5L-10 46Q0 50 10 46L99 5" fill="none" stroke="white" stroke-opacity=".65"/></g>
+<path d="M752 74L733 83L752 92M798 74L817 83L798 92M787 67L763 99" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>
