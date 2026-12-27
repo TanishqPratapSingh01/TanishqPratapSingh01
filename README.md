@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/header.svg" alt="Tanishq Pratap Singh — Software developer working with Java, Spring Boot and React" />
+  <img width="100%" src="https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/header.svg?v=2" alt="Tanishq Pratap Singh — Software developer working with Java, Spring Boot and React" />
 </p>
 
 <p align="center">
@@ -9,7 +9,20 @@
   <a href="https://github.com/TanishqPratapSingh01?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-I’m Tanishq, a final-year IT student at NIET Greater Noida, graduating in 2027. I build Java APIs and React apps, and I’m looking for a software engineering internship. I’m especially interested in how payment systems handle retries, lost connections and duplicate messages.
+I build **Java APIs and React apps**. I’m a final-year IT student at NIET Greater Noida (2027), looking for a software engineering internship. I’m especially interested in what happens when a payment arrives late, twice or out of order.
+
+## GitHub activity
+
+<a href="https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/terrain.svg" alt="3D calendar of my public contributions over the last 365 days, including active days and streaks" /></a>
+
+<details>
+<summary>Animated calendar and streak details</summary>
+
+[![Animated contribution calendar showing activity and streaks over the past 365 days](https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/activity.svg)](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)
+
+<sub>Public activity over 365 days · A streak stays active until a full UTC day passes without a contribution. [View refresh history](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)</sub>
+
+</details>
 
 ## Featured project
 
@@ -39,7 +52,8 @@ Both versions use virtual funds. [Browse the Java source](https://github.com/Tan
 
 ## Open source
 
-In [spring-check PR #16](https://github.com/Siddardha-CH/spring-check/pull/16), I proposed a Java regression test for duplicate files in build folders. The test checks the exact source path because a scanner can report the right number of problems while flagging the wrong file.
+- **[source-map-js #188](https://github.com/7rulnik/source-map-js/pull/188)** · I documented how to replace a dependency that uses the synchronous 0.6 API while keeping 0.7 consumers on their own version. I tested the examples with npm, Yarn and pnpm.
+- **[spring-check #16](https://github.com/Siddardha-CH/spring-check/pull/16)** · I wrote a regression test for a Java scanner that skips build folders. It checks the exact path because a scanner can report the right number of problems while flagging the wrong file.
 
 I’m learning how Kafka consumers handle retries and how Redis fits into backend services. I’d like to contribute to [Apache Fineract](https://github.com/apache/fineract) and would welcome feedback on [SpringForge’s Java exercises](https://github.com/TanishqPratapSingh01/SpringForge).
 
@@ -56,9 +70,3 @@ I’m learning how Kafka consumers handle retries and how Redis fits into backen
 I keep my [Java solutions](https://github.com/TanishqPratapSingh01/NeetCode) on GitHub. Away from the keyboard, I play cricket as an all-rounder.
 
 </details>
-
-## Contribution streak
-
-[![Animated contribution calendar showing activity and streaks over the past 365 days](https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/activity.svg)](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)
-
-<sub>Public activity over 365 days · A streak stays active until a full UTC day passes without a contribution. [View refresh history](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)</sub>
