@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="237" viewBox="0 0 550 237" role="img"><title>SpringForge | Learn Spring Boot with an OOP lab and five guided projects.</title><defs><clipPath id="frame"><rect x="0" y="0" width="550" height="237" rx="19" fill="white" /></clipPath><style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style></defs><g clip-path="url(#frame)"><defs>
+<radialGradient id="glow" ><stop offset="0.000" stop-color="#453584"/><stop offset="1.000" stop-color="#0a111e"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="550" height="237" rx="0" fill="#0a111e" />
+<ellipse cx="451" cy="123" rx="134" ry="130" fill="url(#glow)" opacity=".66"/>
+<text x="28" y="36" fill="#ae9dff" font-family="Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="1.7" text-anchor="start">DEVELOPER TOOLS</text>
+<text x="26" y="80" fill="#f2f7ff" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-1" text-anchor="start">SpringForge</text>
+<text x="28" y="119" fill="#c0cee0" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start">Learn Spring Boot with an OOP</text>
+<text x="28" y="145" fill="#c0cee0" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start">lab and five guided projects.</text>
+<path d="M28 172H522" fill="none" stroke="#27354e" stroke-width="1" />
+<text x="28" y="210" fill="#f2f7ff" font-family="Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400" letter-spacing="0" text-anchor="start">React  /  TypeScript  /  Vite</text>
+<path d="M503 213l14-14m-12 0h12v12" fill="none" stroke="#ae9dff" stroke-width="2.5" />
+<path d="M361 119l83-41 82 41-82 41Z" fill="none" stroke="#453584" stroke-width="1" />
+<path d="M391 98.0l24 -12.0 24 12.0 -24 12.0Z" fill="#dfd9ff" stroke="none" stroke-width="1" /><path d="M391 98.0l24 12.0v23l-24 -12.0Z" fill="#9d89fb" stroke="none" stroke-width="1" /><path d="M415 110.0l24 -12.0v23l-24 12.0Z" fill="#644ec9" stroke="none" stroke-width="1" />
+<path d="M418 84.5l24 -12.0 24 12.0 -24 12.0Z" fill="#ae9dff" stroke="none" stroke-width="1" /><path d="M418 84.5l24 12.0v23l-24 -12.0Z" fill="#7853cb" stroke="none" stroke-width="1" /><path d="M442 96.5l24 -12.0v23l-24 12.0Z" fill="#453584" stroke="none" stroke-width="1" />
+<path d="M418 111.5l24 -12.0 24 12.0 -24 12.0Z" fill="#ae9dff" stroke="none" stroke-width="1" /><path d="M418 111.5l24 12.0v23l-24 -12.0Z" fill="#7853cb" stroke="none" stroke-width="1" /><path d="M442 123.5l24 -12.0v23l-24 12.0Z" fill="#453584" stroke="none" stroke-width="1" />
+<path d="M445 98.0l24 -12.0 24 12.0 -24 12.0Z" fill="#dfd9ff" stroke="none" stroke-width="1" /><path d="M445 98.0l24 12.0v23l-24 -12.0Z" fill="#9d89fb" stroke="none" stroke-width="1" /><path d="M469 110.0l24 -12.0v23l-24 12.0Z" fill="#644ec9" stroke="none" stroke-width="1" />
+<path d="M391 71.0l24 -12.0 24 12.0 -24 12.0Z" fill="#ae9dff" stroke="none" stroke-width="1" /><path d="M391 71.0l24 12.0v23l-24 -12.0Z" fill="#7853cb" stroke="none" stroke-width="1" /><path d="M415 83.0l24 -12.0v23l-24 12.0Z" fill="#453584" stroke="none" stroke-width="1" />
+<path d="M418 41.5l24 -12.0 24 12.0 -24 12.0Z" fill="#dfd9ff" stroke="none" stroke-width="1" /><path d="M418 41.5l24 12.0v23l-24 -12.0Z" fill="#9d89fb" stroke="none" stroke-width="1" /><path d="M442 53.5l24 -12.0v23l-24 12.0Z" fill="#644ec9" stroke="none" stroke-width="1" />
+<path d="M418 84.5l24 -12.0 24 12.0 -24 12.0Z" fill="#dfd9ff" stroke="none" stroke-width="1" /><path d="M418 84.5l24 12.0v23l-24 -12.0Z" fill="#9d89fb" stroke="none" stroke-width="1" /><path d="M442 96.5l24 -12.0v23l-24 12.0Z" fill="#644ec9" stroke="none" stroke-width="1" />
+<path d="M445 71.0l24 -12.0 24 12.0 -24 12.0Z" fill="#ae9dff" stroke="none" stroke-width="1" /><path d="M445 71.0l24 12.0v23l-24 -12.0Z" fill="#7853cb" stroke="none" stroke-width="1" /><path d="M469 83.0l24 -12.0v23l-24 12.0Z" fill="#453584" stroke="none" stroke-width="1" /></g><rect x="0.75" y="0.75" width="548.5" height="235.5" rx="19" fill="none" stroke="#314056" stroke-width="1.5"/></svg>
