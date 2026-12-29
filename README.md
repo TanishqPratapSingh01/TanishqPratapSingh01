@@ -11,16 +11,31 @@
 
 I build **Java APIs and React apps**. I’m a final-year IT student at NIET Greater Noida (2027), looking for a software engineering internship. I’m especially interested in what happens when a payment arrives late, twice or out of order.
 
+## Open source
+
+| Merged contribution | What changed |
+| --- | --- |
+| [spring-check #179](https://github.com/Siddardha-CH/spring-check/pull/179) | Added `--changed-since` to the Java CLI and GitHub Action. It scans changed files, including untracked files and paths with spaces, and skips deleted files. |
+| [Sys-O-Mat #111](https://github.com/chrlns/sysomat/pull/111) | Moved register-width errors from execution to assembly. Fourteen regression cases check the error and its source line. |
+| [Sys-O-Mat #46](https://github.com/chrlns/sysomat/pull/46) | Fixed a stale read in the simulator so an interrupt handler sees changes to the error code stored on the stack. |
+| [spring-check #16](https://github.com/Siddardha-CH/spring-check/pull/16) | Added a regression test that checks exactly which files the scanner visits when build folders are present. |
+
+[Pull requests under review](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ATanishqPratapSingh01+archived%3Afalse+sort%3Aupdated-desc) · [Merged contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ATanishqPratapSingh01+-user%3ATanishqPratapSingh01+sort%3Aupdated-desc)
+
 ## GitHub activity
 
-<a href="https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/terrain.svg" alt="3D calendar of my public contributions over the last 365 days, including active days and streaks" /></a>
+[View the live GitHub calendar](https://github.com/TanishqPratapSingh01#js-contribution-activity-description) · [Refresh history](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)
+
+<sub>The charts use GitHub’s contribution counts, including anonymous private activity. They refresh on a 15-minute schedule and may lag behind GitHub.</sub>
+
+<a href="https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml"><img width="100%" src="https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/terrain.svg?v=3" alt="3D calendar of my contributions over the last 365 days, including active days and streaks" /></a>
 
 <details>
 <summary>Animated calendar and streak details</summary>
 
-[![Animated contribution calendar showing activity and streaks over the past 365 days](https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/activity.svg)](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)
+[![Animated contribution calendar showing activity and streaks over the past 365 days](https://raw.githubusercontent.com/TanishqPratapSingh01/TanishqPratapSingh01/profile-assets/activity.svg?v=3)](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)
 
-<sub>Public activity over 365 days · A streak stays active until a full UTC day passes without a contribution. [View refresh history](https://github.com/TanishqPratapSingh01/TanishqPratapSingh01/actions/workflows/profile.yml)</sub>
+<sub>The streak counts consecutive active dates on GitHub. An unfinished UTC day without activity does not end the streak.</sub>
 
 </details>
 
@@ -49,11 +64,6 @@ Both versions use virtual funds. [Browse the Java source](https://github.com/Tan
 | **[SpringForge](https://github.com/TanishqPratapSingh01/SpringForge)** · [Demo](https://spring-forge.vercel.app/) | Learn Spring Boot through 30 chapters, an OOP lab and five guided projects. | React, TypeScript, Vite |
 | **[InterviewIQ](https://github.com/TanishqPratapSingh01/InterviewIQ)** · [Demo](https://interview-iq-brown-sigma.vercel.app/) | Practise résumé-based interviews by voice and get feedback on each answer. | React, Node.js, MongoDB, Gemini |
 | **[Buddy](https://github.com/TanishqPratapSingh01/Buddy)** · [Setup](https://github.com/TanishqPratapSingh01/Buddy#-getting-started) | Compare roles from different job boards and track applications on a Kanban board. | React, Express, MongoDB |
-
-## Open source
-
-- **[source-map-js #188](https://github.com/7rulnik/source-map-js/pull/188)** · I documented how to replace a dependency that uses the synchronous 0.6 API while keeping 0.7 consumers on their own version. I tested the examples with npm, Yarn and pnpm.
-- **[spring-check #16](https://github.com/Siddardha-CH/spring-check/pull/16)** · I wrote a regression test for a Java scanner that skips build folders. It checks the exact path because a scanner can report the right number of problems while flagging the wrong file.
 
 I’m learning how Kafka consumers handle retries and how Redis fits into backend services. I’d like to contribute to [Apache Fineract](https://github.com/apache/fineract) and would welcome feedback on [SpringForge’s Java exercises](https://github.com/TanishqPratapSingh01/SpringForge).
 
